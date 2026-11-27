@@ -61,3 +61,8 @@ All four pages were rendered headlessly at 1440×900 after the performance pass;
 
 The 3D/animation system is derived from the original Neuroform site; the résumé content belongs to Yuvam Kumar. This is a local study/portfolio build.
 # Yuvam-portfolio
+
+## Live deployment
+
+- Production site: https://yuvam-portfolio.netlify.app
+- Deployed with `npx netlify deploy --dir . --no-build --prod` from this folder.
