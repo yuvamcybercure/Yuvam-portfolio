@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="/">
+<meta charset="utf-8" />
+<script src="js/gate.js"></script>
+<script>/* the 3D's files start downloading now, side by side, not one after another
+   once its 1.5 MB build has run (never on phones: they get the gate) */
+if (!window.NF_GATE) ['js/vendor/neuroform3d.js', 'models/skull_hero.glb', 'models/skull.glb', 'models/mask.glb', 'models/body.glb', 'models/bake.bin'].forEach(function(u, i){
+  var l = document.createElement('link'); l.rel = i ? 'preload' : 'modulepreload'; if (i){ l.as = 'fetch'; l.crossOrigin = 'anonymous'; } l.href = u; document.head.appendChild(l); });</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Yuvam Kumar</title>
+<meta name="description" content="Contact Yuvam Kumar — software developer, full-stack engineer and AI builder." />
+<!-- link preview (Slack, Telegram, X, LinkedIn…): image 1200 × 630 at assets/og.jpg -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Yuvam Kumar" />
+<meta property="og:title" content="Contact — Yuvam Kumar" />
+<meta property="og:description" content="Contact Yuvam Kumar — software developer, full-stack engineer and AI builder." />
+<meta property="og:url" content="http://localhost:5173/contact" />
+<meta property="og:image" content="http://localhost:5173/assets/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Contact — Yuvam Kumar" />
+<meta name="twitter:description" content="Contact Yuvam Kumar — software developer, full-stack engineer and AI builder." />
+<meta name="twitter:image" content="http://localhost:5173/assets/og.jpg" />
+<meta name="theme-color" content="#000000" />
+<link rel="icon" href="favicon.ico?v=2" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preload" href="fonts/pp-formula-condensed-black.woff" as="font" type="font/woff" crossorigin />
+<script src="js/transition.js"></script>
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/sections.css" />
+<link rel="stylesheet" href="css/contact.css" />
+<script>document.documentElement.classList.add('is-contact');</script>
+</head>
+
+<body data-page="contact">
+
+<!-- THE 3D: one moment of the home page's (js/contact.js holds it) -->
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<main class="ct" data-barba="container" data-barba-namespace="contact">
+
+  <!-- HEADER -->
+  <header class="ct-nav">
+    <a class="ct-nav__logo" href="/" aria-label="Yuvam Kumar — home"><img src="assets/svg/logo.svg" width="167" height="33" alt="YUVAM KUMAR" /></a>
+    <nav aria-label="Main">
+      <ul class="ct-nav__links">
+        <li><a class="t" href="/work">Work</a></li>
+        <li><a class="t" href="/about">About</a></li>
+      </ul>
+    </nav>
+    <a class="ct-nav__cta" href="mailto:yuvamk6@gmail.com"><span class="t">Get in touch</span></a>
+  </header>
+
+  <!-- THE PANEL (Figma Frame 221) -->
+  <section class="ct-panel" aria-label="Contact Yuvam Kumar">
+    <div class="ct-orbs-clip"><svg class="ct-orbs" aria-hidden="true"></svg></div>
+
+    <h1 class="ct-title">
+      <span class="ct-w ct-w--start">Let's</span>
+      <span class="ct-w ct-w--the">Build</span>
+      <span class="ct-w ct-w--dialogue">Something</span>
+      <span class="ct-w ct-w--protocol">Real</span>
+    </h1>
+    <!-- the mark between START and THE -->
+    <!-- the stripes drift left to right inside their shapes -->
+    <svg class="ct-hatch ct-hatch--l" viewBox="0 0 48 92" aria-hidden="true"><defs><pattern id="hp-l" width="10.35" height="92" patternUnits="userSpaceOnUse" patternTransform="skewX(-22.60)"><rect width="4.33" height="92" fill="#FDF4DF"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="10.35 0" dur="1.1s" repeatCount="indefinite" additive="sum"/></pattern><clipPath id="hc-l"><polygon points="0,92 0,18.5 11,18.5 13,13.9 13,0 48,0 48,92"/></clipPath></defs><rect x="0" y="0" width="48" height="92" fill="url(#hp-l)" clip-path="url(#hc-l)"/></svg>
+    <svg class="ct-mark ct-mark--title" viewBox="0 0 149 93" aria-hidden="true"><use href="#ct-mark"/></svg>
+    <svg class="ct-hatch ct-hatch--r" viewBox="0 0 24 93" aria-hidden="true"><defs><pattern id="hp-r" width="10.35" height="93" patternUnits="userSpaceOnUse" patternTransform="skewX(-22.60)"><rect width="4.33" height="93" fill="#FDF4DF"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="10.35 0" dur="1.1s" repeatCount="indefinite" additive="sum"/></pattern><clipPath id="hc-r"><polygon points="0,93 8.7,7.3 11.5,0 11.5,11 23.76,21.7 23.5,86.7 21.1,93"/></clipPath></defs><rect x="0" y="0" width="24" height="93" fill="url(#hp-r)" clip-path="url(#hc-r)"/></svg>
+
+    <ul class="ct-sub">
+      <li data-lines data-lines-delay="0">// Software Developer</li>
+      <li data-lines data-lines-delay=".18">// Full Stack Engineer · AI Builder</li>
+    </ul>
+    <p class="ct-l ct-l--sl" data-lines data-lines-delay=".36">//</p>
+    <p class="ct-l ct-l--yr" data-lines data-lines-delay=".36">2026</p>
+    <p class="ct-l ct-l--usa" data-lines data-lines-delay=".36">INDIA</p>
+
+    <p class="ct-l ct-l--l" data-lines data-lines-delay=".54">09</p>
+    <p class="ct-l ct-l--c" data-lines data-lines-delay=".54">IST</p>
+    <p class="ct-l ct-l--r" data-lines data-lines-delay=".54">18</p>
+    <svg class="ct-tick ct-tick--l" viewBox="0 0 9 17" aria-hidden="true"><path d="M.5 0V17M.5 8.5H9"/></svg>
+    <svg class="ct-tick ct-tick--r" viewBox="0 0 9 17" aria-hidden="true"><path d="M8.5 0V17M8.5 8.5H0"/></svg>
+
+    <!-- THE FOLDER: green front, the details on its back (js/contact.js turns it) -->
+    <div class="ct-card" tabindex="0" aria-label="Contact details" data-no-scramble>
+      <div class="ct-card__in"></div>
+      <!-- the two faces, as templates: js/contact.js cuts them into strips so the card can bend -->
+      <template class="ct-face-front">
+        <div class="ct-face ct-face--front">
+          <span class="ct-tex"></span>
+          <svg class="ct-tab" viewBox="0 0 226 15"><path d="M0 0H190.496C193.783 0 197.031 0.72271 200.008 2.11696L225.821 14.2054H0V0Z"/></svg>
+          <a class="ct-tab__t" href="https://github.com/yuvamk" target="_blank" rel="noopener">GitHub / yuvamk</a>
+          <div class="ct-body">
+            <img class="ct-logo" src="assets/svg/logo.svg" alt="YUVAM KUMAR" />
+                        <span class="ct-small ct-small--bl">Meerut, UP · Ghaziabad, IN</span>
+            <span class="ct-small ct-small--br">yuvamk6@gmail.com</span>
+          </div>
+        </div>
+      </template>
+      <template class="ct-face-back">
+        <div class="ct-face ct-face--back">
+          <div class="ct-body">
+            <svg class="ct-mark ct-mark--card" viewBox="0 0 149 93" aria-hidden="true"><use href="#ct-mark"/></svg>
+            <div class="ct-phones"><a href="tel:+918650825573">+91 86508 25573</a><a href="https://github.com/yuvamk" target="_blank" rel="noopener">github.com/yuvamk</a></div>
+            <a class="ct-mail" href="mailto:yuvamk6@gmail.com">yuvamk6@gmail.com</a>
+            <div class="ct-hours"><span>Open to opportunities</span><span>Remote · India</span></div>
+            <p class="ct-crit">Usually replies within 24 hours</p>
+          </div>
+          <svg class="ct-tab ct-tab--back" viewBox="0 0 226 15"><path d="M0 14.2051H190.496C193.783 14.2051 197.031 13.4824 200.008 12.0881L225.821 0H0V14.2051Z"/></svg>
+          <a class="ct-tab__t ct-tab__t--back" href="https://www.linkedin.com/in/yuvam-kumar-637712227" target="_blank" rel="noopener">LinkedIn / Yuvam Kumar</a>
+        </div>
+      </template>
+    </div>
+  </section>
+
+  <!-- shared shapes -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ct-stripes-l" viewBox="0 0 48 92"><path fill="#FDF4DF" d="M1.16992 92H0V84.3975L35.1084 0H39.4414L1.16992 92ZM48 4.27246L11.5068 92H7.1748L45.4453 0H48V4.27246ZM48 29.1211L21.8428 92H17.5117L48 18.707V29.1211ZM48 53.9678L32.1797 92H27.8467L48 43.5527V53.9678ZM48 78.8154L42.5156 92H38.1836L48 68.4014V78.8154ZM0 69.9629V59.5479L24.7715 0H29.1045L0 69.9629ZM0 45.1172V34.7021L6.74023 18.5H11.0723L0 45.1172ZM0 20.2686V18.5H0.735352L0 20.2686ZM13 13.8662V3.45117L14.4355 0H18.7686L13 13.8662Z"/></symbol>
+      <symbol id="ct-stripes-r" viewBox="0 0 24 93"><path fill="#FDF4DF" d="M23.5225 86.7256L21.1006 92.9766H16.8164L23.5635 75.5664L23.5225 86.7256ZM23.6221 59.8018L10.7646 92.9766H6.47949L23.6631 48.6406L23.6221 59.8018ZM23.7207 32.875L0.426758 92.9766H0L1.36426 79.502L23.7617 21.7139L23.7207 32.875ZM18.2324 20.3701L3.50391 58.3691L5.01953 43.4023L13.9473 20.3701H18.2324ZM11.5156 11.0273L7.16113 22.2646L8.67676 7.29883L11.5049 0L11.5156 11.0273Z"/></symbol>
+      <!-- the mark: a framed "/" with bars, as the file's Group 80 -->
+      <symbol id="ct-mark" viewBox="0 0 149 93">
+        <path d="M136.04 91.5039H1.49805L1.62695 1.89062L147.117 1.5L136.04 91.5039Z" fill="#000" stroke="#FDF4DF" stroke-width="2.99276"/>
+        <rect x="4.97656" y="5.37012" width="8.95846" height="82.6434" fill="#FDF4DF"/>
+        <rect x="15.9258" y="5.37012" width="8.95846" height="82.6434" fill="#FDF4DF"/>
+        <path d="M133.667 5.37896L142.84 5.38062L132.389 88.0209L122.999 88.0209L133.667 5.37896Z" fill="#FDF4DF"/>
+        <path d="M122.151 5.37896L131.325 5.38062L120.873 88.0209L111.484 88.0209L122.151 5.37896Z" fill="#FDF4DF"/>
+        <path d="M55.5605 88.0135H43.7969V69.1236L83.7932 20.0098V5.37012H95.5569V24.26L55.5605 73.3738V88.0135Z" fill="#FDF4DF"/>
+        <text x="32.3" y="15.5" fill="#FDF4DF" font-family="PP Formula Condensed" font-weight="900" font-size="12" text-anchor="end">8</text>
+        <text x="77.8" y="88.3" fill="#FDF4DF" font-family="PP Formula Condensed" font-weight="900" font-size="12">15&#160;&#160;999</text>
+      </symbol>
+    </defs>
+  </svg>
+
+</main>
+
+<script src="js/vendor/cdn/gsap.min.js"></script>
+<script src="js/lifecycle.js"></script>
+<script src="js/reveals.js"></script>
+<script src="js/texture.js"></script>
+<script src="js/grain.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/lines.js"></script>
+<script src="js/scramble.js"></script>
+
+<script>window.PAGE.mount(document.querySelector('[data-barba="container"]'));</script>
+
+<!-- THE 3D ENGINE (the home page's) is loaded by js/contact.js once the page has come in -->
+</body>
+</html>

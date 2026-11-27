@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="preload" as="fetch" href="assets/skull-lo.bin" crossorigin fetchpriority="high">
+<meta charset="utf-8" />
+<script src="js/gate.js"></script>
+<script>/* the 3D's files start downloading now, side by side, not one after another
+   once its 1.5 MB build has run (never on phones: they get the gate) */
+if (!window.NF_GATE) ['js/vendor/neuroform3d.js', 'models/skull_hero.glb', 'models/skull.glb', 'models/mask.glb', 'models/body.glb', 'models/bake.bin'].forEach(function(u, i){
+  var l = document.createElement('link'); l.rel = i ? 'preload' : 'modulepreload'; if (i){ l.as = 'fetch'; l.crossOrigin = 'anonymous'; } l.href = u; document.head.appendChild(l); });</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yuvam Kumar — Software Developer · Full Stack Engineer · AI Builder</title>
+<meta name="description" content="Yuvam Kumar — software developer, full-stack engineer and AI builder. Selected projects, experience and links." />
+<!-- link preview (Slack, Telegram, X, LinkedIn…): image 1200 × 630 at assets/og.jpg -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Yuvam Kumar" />
+<meta property="og:title" content="Yuvam Kumar — Software Developer · AI Builder" />
+<meta property="og:description" content="Yuvam Kumar — software developer, full-stack engineer and AI builder. Selected projects, experience and links." />
+<meta property="og:url" content="http://localhost:5173/" />
+<meta property="og:image" content="http://localhost:5173/assets/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Yuvam Kumar — Software Developer · AI Builder" />
+<meta name="twitter:description" content="Yuvam Kumar — software developer, full-stack engineer and AI builder. Selected projects, experience and links." />
+<meta name="twitter:image" content="http://localhost:5173/assets/og.jpg" />
+<meta name="theme-color" content="#000000" />
+<link rel="icon" href="favicon.ico?v=2" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+<!-- PRELOAD THE ONE FACE THE PAGE USES. crossorigin is REQUIRED on a font
+     preload even same-origin, or the browser fetches the file twice. -->
+<link rel="preload" href="fonts/pp-formula-condensed-black.woff" as="font" type="font/woff" crossorigin />
+
+<script src="js/transition.js"></script>
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/sections.css" />
+<link rel="stylesheet" href="css/footer.css" />
+
+<!-- THE ANTI-FLASH CLASS, SET BEFORE THE FIRST PAINT. Set from JS so a
+     visitor with JS disabled gets a visible page, never a blank one. -->
+<script>
+  document.documentElement.classList.add('is-booting', 'title-pending', 'intro-pending');
+  /* safety net: whatever goes wrong, everything is on screen in the end —
+     but never while the loader still covers the page (it would show, then
+     hide again for its reveal) */
+  (function net(){ setTimeout(function(){
+    if (window.LOADER && window.LOADER.active) return net();
+    setTimeout(function(){ document.documentElement.classList.remove('title-pending', 'intro-pending'); }, 6000);
+  }, 15000); })();
+</script>
+</head>
+
+<body data-page="home">
+
+<!-- THE LOADER. First in <body> so it covers the page before its first paint. -->
+<script src="js/loader.js"></script>
+
+<!-- THE 3D. One canvas behind the whole page, drawn by js/vendor/neuroform3d.js
+     (the Neuroform artifact's engine); js/scroll.js is the clock it follows. -->
+<div class="hero-grad" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<!-- the preloader's skull: the real 3D skull, light (js/preskull.js), until the big 3D takes over (js/intro.js) -->
+<canvas class="pre-skull" aria-hidden="true"></canvas>
+<script src="js/preskull.js"></script>
+
+<main data-barba="container" data-barba-namespace="home">
+
+  <!-- ================= SECTION 01 — HERO (Figma "Index", 15197:341) ================= -->
+  <section class="section hero" data-section="01" aria-label="Yuvam Kumar portfolio">
+
+    <!-- NAV -->
+    <a class="nav__logo" href="/" aria-label="Yuvam Kumar — home">
+      <img src="assets/svg/logo.svg" width="167" height="33" alt="YUVAM KUMAR" />
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a class="t" href="/work">Work</a></li>
+        <li><a class="t" href="/about">About</a></li>
+      </ul>
+    </nav>
+    <!-- the phone frame has MENU in place of the three links -->
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="mmenu"><span class="t">Menu</span></button>
+
+    <!-- LEFT HUD PANEL — decoration and telemetry labels -->
+    <div class="hud" aria-hidden="true">
+      <img class="brk brk--tl" src="assets/svg/bracket-tl.svg" width="17" height="17" alt="" />
+      <img class="brk brk--tr" src="assets/svg/bracket-tr.svg" width="17" height="17" alt="" />
+      <img class="brk brk--bl" src="assets/svg/bracket-bl.svg" width="17" height="17" alt="" />
+      <img class="brk brk--br" src="assets/svg/bracket-br.svg" width="17" height="17" alt="" />
+      <img class="tee tee--top"    src="assets/svg/tee-top.svg"    width="17" height="9"  alt="" />
+      <img class="tee tee--bottom" src="assets/svg/tee-bottom.svg" width="17" height="9"  alt="" />
+      <img class="tee tee--left"   src="assets/svg/tee-left.svg"   width="9"  height="17" alt="" />
+      <img class="tee tee--right"  src="assets/svg/tee-right.svg"  width="9"  height="17" alt="" />
+      <span class="rule rule--v"></span>
+      <span class="rule rule--h"></span>
+
+      <p class="t lbl lbl--tl">Full Stack Engineer</p>
+      <p class="t lbl lbl--tc">AI Builder</p>
+      <p class="t lbl lbl--tr">TypeScript · React · Node</p>
+      <p class="t lbl lbl--bl">Web · Mobile · Backend</p>
+      <p class="t lbl lbl--br">1M+ Lines Shipped</p>
+
+      <div class="coord coord--y"><span class="t">7.07</span><span class="t">CGPA</span></div>
+      <div class="coord coord--x"><span class="t">2025</span><span class="t">GRAD</span></div>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="col">
+      <a class="cta" href="/contact"><span class="t">Get in touch</span></a>
+
+      <div class="viewer">
+        <img class="tick tick--tl" src="assets/svg/tick-tl.svg" width="6" height="6" alt="" />
+        <img class="tick tick--bl" src="assets/svg/tick-bl.svg" width="6" height="6" alt="" />
+        <img class="tick tick--br" src="assets/svg/tick-br.svg" width="6" height="6" alt="" />
+
+        <p class="t v-lbl--1">Built to ship</p>
+        <p class="t v-lbl--2" data-lines-delay=".22">Systems built for the real world</p>
+
+        <ul class="thumbs" aria-label="Choose a view">
+          <li><button class="thumb thumb--1" type="button" aria-pressed="false" aria-label="Skull view">
+            <img class="thumb__frame thumb__frame--off" src="assets/svg/icon-frame.svg" width="78" height="78" alt="" />
+            <img class="thumb__frame thumb__frame--on"  src="assets/svg/icon-frame-active.svg" width="78" height="78" alt="" />
+            <span class="thumb__img"></span>
+          </button></li>
+          <li><button class="thumb thumb--2 is-active" type="button" aria-pressed="true" aria-label="Mask view">
+            <img class="thumb__frame thumb__frame--off" src="assets/svg/icon-frame.svg" width="78" height="78" alt="" />
+            <img class="thumb__frame thumb__frame--on"  src="assets/svg/icon-frame-active.svg" width="78" height="78" alt="" />
+            <span class="thumb__img"></span>
+          </button></li>
+          <li><button class="thumb thumb--3" type="button" aria-pressed="false" aria-label="Body view">
+            <img class="thumb__frame thumb__frame--off" src="assets/svg/icon-frame.svg" width="78" height="78" alt="" />
+            <img class="thumb__frame thumb__frame--on"  src="assets/svg/icon-frame-active.svg" width="78" height="78" alt="" />
+            <span class="thumb__img"></span>
+          </button></li>
+        </ul>
+
+        <p class="t v-lbl--range">Core stack</p>
+        <p class="t v-lbl--mid">Next.js</p>
+        <p class="t v-lbl--max">Node.js</p>
+
+        <button class="scan" type="button" aria-label="View in 3D">
+          <img src="assets/svg/scan.svg" width="24" height="24" alt="" />
+        </button>
+      </div>
+
+      <div class="title">
+        <!-- REAL TEXT, set in PP Formula Condensed Black exactly as the Figma
+             outline was (116px on the 568 column, -2% tracking). The three
+             lines are separate boxes because the file places each one. -->
+        <h1 class="title__type" aria-label="Software developer, full stack engineer and AI builder">
+          <span class="ln ln--1">Software</span>
+          <span class="ln ln--2">Developer</span>
+          <span class="ln ln--3">&amp; AI Builder</span>
+          <!-- the slash and the circle belong to the headline's ink: inside the
+               h1 so the reveal treats them as part of the lettering -->
+          <svg class="title__slash" viewBox="0 0 58 93" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.1818 93H0V71.7429L44.8182 16.4743V0H58V21.2571L13.1818 76.5257V93Z"/></svg>
+          <span class="title__dot" aria-hidden="true"></span>
+        </h1>
+        <div class="title__tex" aria-hidden="true">
+          <span class="ln ln--1">Software</span>
+          <span class="ln ln--2">Developer</span>
+          <span class="ln ln--3">&amp; AI Builder</span>
+        </div>
+        <span class="title__dot-tex" aria-hidden="true"></span>
+        <img class="title__icon title__icon--1" src="assets/svg/recycle.svg" width="24" height="24" alt="Code" />
+        <img class="title__icon title__icon--2" src="assets/svg/warning.svg" width="24" height="24" alt="Contact" />
+      </div>
+    </div>
+
+
+  </section>
+
+</main>
+
+<!-- PHONE MENU SHEET (opened by .nav__menu) -->
+<div class="mmenu" id="mmenu" hidden>
+  <ul>
+    <li><a class="t" href="/work">Work</a><span class="t">I</span></li>
+    <li><a class="t" href="/about">About</a><span class="t">II</span></li>
+  </ul>
+</div>
+
+<!-- ---- LIBRARIES -----------------------------------------------------------
+     Pinned versions, never @latest. Order matters — plugins after the core. -->
+<script src="js/vendor/cdn/gsap.min.js"></script>
+<script src="js/vendor/cdn/ScrollTrigger.min.js"></script>
+<script src="js/vendor/cdn/CustomEase.min.js"></script>
+<script src="js/vendor/cdn/lenis.min.js"></script>
+
+<!-- ---- THE SITE ------------------------------------------------------------ -->
+<script src="js/lifecycle.js"></script>
+<script src="js/anim.js"></script>
+<script src="js/main.js"></script>
+<script src="js/look.js"></script>
+<script src="js/reveals.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/titlefx.js"></script>
+<script src="js/scramble.js"></script>
+<script src="js/texture.js"></script>
+<script src="js/grain.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/scene3d.js"></script>
+<script src="js/story.js"></script>
+<script src="js/ftip.js"></script>
+<script src="js/lines.js"></script>
+
+<script src="js/scroll.js"></script>
+
+<!-- DEV ONLY: the settings console. Inert on the public site unless ?edit
+     is in the address; always on for localhost and a file opened from disk. -->
+
+<script>window.PAGE.mount(document.querySelector('[data-barba="container"]'));</script>
+
+<!-- THE 3D ENGINE: a module, so it runs once the page is parsed. Its models
+     are models/*.glb (about 6 MB); the loader waits for them (up to 12s). -->
+<script>if (!window.NF_GATE){ const s = document.createElement('script'); s.type = 'module'; s.src = 'js/vendor/neuroform3d.js'; document.body.appendChild(s); }</script>
+
+</body>
+</html>

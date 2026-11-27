@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="/">
+<meta charset="utf-8" />
+<script src="js/gate.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About — Yuvam Kumar</title>
+<meta name="description" content="Profile, experience, skills and achievements of Yuvam Kumar." />
+<!-- link preview (Slack, Telegram, X, LinkedIn…): image 1200 × 630 at assets/og.jpg -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Yuvam Kumar" />
+<meta property="og:title" content="About — Yuvam Kumar" />
+<meta property="og:description" content="Profile, experience, skills and achievements of Yuvam Kumar." />
+<meta property="og:url" content="http://localhost:5173/about" />
+<meta property="og:image" content="http://localhost:5173/assets/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="About — Yuvam Kumar" />
+<meta name="twitter:description" content="Profile, experience, skills and achievements of Yuvam Kumar." />
+<meta name="twitter:image" content="http://localhost:5173/assets/og.jpg" />
+<meta name="theme-color" content="#000000" />
+<link rel="icon" href="favicon.ico?v=2" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preload" href="fonts/pp-formula-condensed-black.woff" as="font" type="font/woff" crossorigin />
+<script src="js/transition.js"></script>
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/sections.css" />
+<link rel="stylesheet" href="css/about.css" />
+<link rel="stylesheet" href="css/footer.css" />
+<script>
+  document.documentElement.classList.add('is-booting', 'is-about');
+  /* the page's scroll stops (js/scroll.js): ticket, gauges, stamps, end,
+     the game's level select (its routes draw on the scroll to 12.6),
+     the footer (14.5) */
+  window.SCROLL_PAGE = { chapters: [0, 1, 2.2, 3.2, 4.2, 5.2, 6.4, 7.9, 10.0, 11.8, 13.7], rate: function(v){ return v > 11.45 && v < 12.05 ? 1 / 5 : 1; } };   /* the game (11.8-11.85) holds: five times the scroll to leave it */
+</script>
+</head>
+
+<body data-page="about">
+
+<main data-barba="container" data-barba-namespace="about">
+
+  <!-- HEADER — the home page's, same place, same type -->
+  <header class="ab-nav">
+    <a class="ab-nav__logo" href="/" aria-label="Yuvam Kumar — home">
+      <img src="assets/svg/logo.svg" width="167" height="33" alt="YUVAM KUMAR" />
+    </a>
+    <nav aria-label="Main">
+      <ul class="ab-nav__links">
+        <li><a class="t" href="/work">Work</a></li>
+        <li><a class="t is-current" href="/about" aria-current="page">About</a></li>
+      </ul>
+    </nav>
+    <a class="ab-nav__cta" href="/contact"><span class="t">Get in touch</span></a>
+  </header>
+
+  <!-- THE TICKET SECTION (built by js/about.js) -->
+  <section class="ab" aria-label="About Yuvam Kumar"></section>
+
+  <!-- THE OXYGEN DELIVERY FRAMEWORK (js/about-game.js) -->
+  <section class="gm" aria-label="Project notes — explore the hidden modules"></section>
+
+  <!-- THE FOOTER (js/footer.js): the home page's, over its live 3D mask in the beam (js/about-3d.js; a still until it is up) -->
+  <div class="ab-fin">
+    <div class="ab-fin__bg"></div>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <svg class="ab-slash" viewBox="73 -9 118 153" aria-hidden="true"><path d="M116.182 114H103V92.7429L147.818 37.4743V21H161V42.2571L116.182 97.5257V114Z"/></svg>
+    <div class="ab-fin__ui"></div>
+  </div>
+
+</main>
+
+
+<script src="js/vendor/cdn/gsap.min.js"></script>
+
+<script src="js/lifecycle.js"></script>
+<script src="js/reveals.js"></script>
+<script src="js/texture.js"></script>
+<script src="js/grain.js"></script>
+<script src="js/about-layers.js"></script>
+<script src="js/about.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/about-3d.js"></script>
+<script src="js/about-game.js"></script>
+<script>if (!window.NF_GATE){ const s = document.createElement('script'); s.type = 'module'; s.src = 'js/ticket3d.js'; document.body.appendChild(s); }</script>
+<script src="js/lines.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/scramble.js"></script>
+
+<script>window.PAGE.mount(document.querySelector('[data-barba="container"]'));</script>
+</body>
+</html>
