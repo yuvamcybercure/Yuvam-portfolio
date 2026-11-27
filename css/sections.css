@@ -964,7 +964,6 @@ html.is-finale .hero .nav__logo, html.is-finale .hero .nav__links, html.is-final
 .pre-skull{ position:fixed; inset:0; width:100%; height:100%; z-index:2; pointer-events:none; display:none;
   image-rendering:pixelated; filter:drop-shadow(0 0 22px rgba(255,244,214,.3)); }   /* in blocks; the big one's glow */
 html.intro-pending .pre-skull{ display:block; }
-@media (max-width:720px){ html.intro-pending .pre-skull{ display:none; } }
 
 /* THE FILTER'S NAMES at the cursor (js/ftip.js) */
 .ftip{ position:fixed; left:0; top:0; z-index:70; pointer-events:none;

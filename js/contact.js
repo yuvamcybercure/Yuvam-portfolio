@@ -140,11 +140,9 @@
      shaders), and loading it with the page froze the way in. It starts once
      the title has come in; the canvas fades in when it draws. */
   /* the engine starts at once: the figure on the left is there from the start */
-  if (!window.NF_GATE){
-    const sc = document.createElement('script');
-    sc.type = 'module'; sc.src = 'js/vendor/neuroform3d.js';
-    (document.body || document.documentElement).appendChild(sc);
-  }
+  const sc = document.createElement('script');
+  sc.type = 'module'; sc.src = 'js/vendor/neuroform3d.js';
+  (document.body || document.documentElement).appendChild(sc);
 })();
 
 /* ---- the panel ----------------------------------------------------------------------- */

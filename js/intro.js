@@ -25,8 +25,6 @@
     texts: false, rightOn: false,
   };
   const end = () => { INTRO.texts = INTRO.rightOn = true; rHud(); rRight(); root.classList.remove('intro-pending'); };
-  if (window.NF_GATE) return;   /* phones: the gate (js/gate.js) instead
-  */
   if (!hero || reduced){ end(); return; }
 
   const q = s => [...hero.querySelectorAll(s)];

@@ -3,10 +3,9 @@
 <head>
 <link rel="preload" as="fetch" href="assets/skull-lo.bin" crossorigin fetchpriority="high">
 <meta charset="utf-8" />
-<script src="js/gate.js"></script>
 <script>/* the 3D's files start downloading now, side by side, not one after another
-   once its 1.5 MB build has run (never on phones: they get the gate) */
-if (!window.NF_GATE) ['js/vendor/neuroform3d.js', 'models/skull_hero.glb', 'models/skull.glb', 'models/mask.glb', 'models/body.glb', 'models/bake.bin'].forEach(function(u, i){
+   once its 1.5 MB build has run */
+['js/vendor/neuroform3d.js', 'models/skull_hero.glb', 'models/skull.glb', 'models/mask.glb', 'models/body.glb', 'models/bake.bin'].forEach(function(u, i){
   var l = document.createElement('link'); l.rel = i ? 'preload' : 'modulepreload'; if (i){ l.as = 'fetch'; l.crossOrigin = 'anonymous'; } l.href = u; document.head.appendChild(l); });</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Yuvam Kumar — Software Developer · Full Stack Engineer · AI Builder</title>
@@ -216,7 +215,7 @@ if (!window.NF_GATE) ['js/vendor/neuroform3d.js', 'models/skull_hero.glb', 'mode
 
 <!-- THE 3D ENGINE: a module, so it runs once the page is parsed. Its models
      are models/*.glb (about 6 MB); the loader waits for them (up to 12s). -->
-<script>if (!window.NF_GATE){ const s = document.createElement('script'); s.type = 'module'; s.src = 'js/vendor/neuroform3d.js'; document.body.appendChild(s); }</script>
+<script>const s = document.createElement('script'); s.type = 'module'; s.src = 'js/vendor/neuroform3d.js'; document.body.appendChild(s);</script>
 
 </body>
 </html>

@@ -16,12 +16,11 @@
    ========================================================================== */
 (function(){
   'use strict';
-  /* GATE (phones, js/gate.js): the same light skull is the phone's whole 3D —
-     sharp (no blocks), turning round its own upright, nothing else */
-  const GATE = !!window.NF_GATE;
-  const LIGHT = !GATE && !!(document.querySelector('.wk-hero') || /\/work\/?$/.test(location.pathname));
-  const cv = document.querySelector(GATE ? '.gate-skull' : '.pre-skull');
-  if (!cv || (!GATE && innerWidth <= 720)) return;
+  /* The loader skull: the real light skull on every screen, including phones. */
+  const GATE = false;
+  const LIGHT = !!(document.querySelector('.wk-hero') || /\/work\/?$/.test(location.pathname));
+  const cv = document.querySelector('.pre-skull');
+  if (!cv) return;
   const gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false });
   if (!gl) return;
 

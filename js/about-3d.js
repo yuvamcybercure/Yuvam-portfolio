@@ -63,7 +63,6 @@
   let asked = false;
   (function wait(){
     const p = window.__app && window.__app.S ? window.__app.S.p : 0;
-    if (window.NF_GATE) return;
     if (!asked && p > 10.2){
       asked = true;
       const sc = document.createElement('script');

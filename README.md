@@ -23,7 +23,7 @@ The server is required because the 3D engine fetches `.glb` / `.bin` files. If p
 | `/about` | Animated ticket "Profile" with résumé metrics and skill columns, plus an interactive project-notes game. Each note has a working project link. |
 | `/contact` | The flipping green folder card with email, phone, GitHub and LinkedIn. |
 
-On screens ≤720px the original gate is kept: the light rotating skull, HUD frame and a contact button, with the heavy 3D skipped.
+The phone gate has been removed. Phones load the same portfolio; the light rotating skull is used only by the page loader. `/work` sets `<base href="/">` so its CSS, fonts and scripts resolve correctly on Netlify clean URLs (`/work/`).
 
 ## Résumé content used
 
@@ -55,7 +55,7 @@ All ten hyperlinks embedded in `Yuvam_Resume002.pdf` are wired into the site.
 
 ## Verification
 
-All four pages were rendered headlessly at 1440×900 after the performance pass; no JavaScript exceptions or failed resource requests were reported. On the home page, 19 wheel steps now carry `p` from 0 to 20 through the mask, dive, red section and final card (previously the story files were empty and the page stopped after the mask). The local tree was compared with `https://www.neuroformtech.com/`: no zero-byte files, no unexpected source differences, and all 73 referenced local assets resolve, including the About page's template-built ticket images and the four skeleton poses.
+All four pages were rendered headlessly at 1440×900 after the performance pass; no JavaScript exceptions or failed resource requests were reported. On the home page, 19 wheel steps now carry `p` from 0 to 20 through the mask, dive, red section and final card (previously the story files were empty and the page stopped after the mask). Home and Work were also checked at 390×844: no gate DOM or `nf-gate` class, the loader skull canvas is present, and the Work CSS applies (fixed nav, condensed font, black background). The local tree was compared with `https://www.neuroformtech.com/`: no zero-byte files, no unexpected source differences, and all 73 referenced local assets resolve, including the About page's template-built ticket images and the four skeleton poses.
 
 ## Credit
 
